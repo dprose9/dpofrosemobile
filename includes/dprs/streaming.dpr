@@ -1,0 +1,89 @@
+Stream:&nbsp; 
+<span class="socgrnfoot">	
+	<a href="https://spotify.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		Spotify
+	</a>
+</span> | 
+<span class="socmagfoot">	
+	<a href="https://applemusic.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		Apple Music
+	</a>
+</span> | 
+<span class="socredfoot">	
+	<a href="https://youtubemusic.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		YouTube Music
+	</a>
+</span> | 
+<span class="soctrqfoot">	
+	<a href="https://amazonmusic.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		Amazon Music
+	</a>
+</span> | 
+<span class="socgryfoot">	
+	<a href="https://tidal.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		Tidal
+	</a>
+</span> | 
+<span class="socmagfoot">	
+	<a href="https://deezer.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		Deezer
+	</a>
+</span> | 
+<span class="socredfoot">	
+	<a href="https://iheartradio.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		iHeart Radio
+	</a>
+</span> | 
+<span class="socblufoot">	
+	<a href="https://pandora.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		Pandora
+	</a>
+</span> | 
+<span class="soctrqfoot">	
+	<a href="https://kkbox.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		KKBox
+	</a>
+</span> | 
+<span class="socgryfoot">
+	<a href="https://qobuz.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		Qobuz
+	</a>
+</span> | 
+<span class="socyelfoot">	
+	<a href="https://soundcloud.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		Soundcloud
+	</a>
+</span> | 
+<span class="socmagfoot">	
+	<a href="https://audius.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		Audius
+	</a>
+</span> | 
+<span class="socyelfoot">	
+	<a href="https://audiomack.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		Audiomack
+	</a>
+</span>
+<br>
+<br>
+Purchase:&nbsp; 
+<span class="socmagfoot">
+	<a href="https://itunes.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		iTunes
+	</a>
+</span> | 
+<span class="socblufoot">
+	<a href="https://bandcamp.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		Bandcamp
+	</a>
+</span> | 
+<span class="soctrqfoot">
+	<a href="https://7digital.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		7Digital
+	</a>
+</span> | 
+<span class="socgryfoot">
+	<a href="https://qobuz.dpofrose.com" target="_blank" rel="noopener noreferrer">
+		Qobuz
+	</a>
+</span>
